@@ -1,4 +1,4 @@
-# DealScale Clarity Data SDK (Python)
+# CyberOni Clarity Data SDK (Python)
 
 Important: Clarity must not be used on sites/apps targeting users under 18.
 
